@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Misbah Uddin</h1>
 
 <h3 align="center">
-Full Stack Software Engineer • Ruby on Rails • AI Applications
+AI Engineer • GenAI / LLM Applications • Software Engineer (Ruby on Rails)
 </h3>
 
 <p align="center">
-Building scalable backend systems, modern web applications, cloud-native solutions, and AI-powered software.
+Building LLM-powered applications, RAG systems, and the scalable backends that make them production-ready.
 </p>
 
 <p align="center">
@@ -18,143 +18,103 @@ Building scalable backend systems, modern web applications, cloud-native solutio
 
 ## 👨‍💻 About Me
 
-I'm a **Full Stack Software Engineer** from **India** with **2.5+ years of professional experience** building production-grade web applications.
+I'm an **AI Engineer and Software Engineer** from **India** with **3+ years of professional experience** building production backends in **Ruby on Rails**: REST APIs, asynchronous workflows, and data pipelines for an IoT monitoring platform.
 
-My primary expertise is **Ruby on Rails**, where I've designed and maintained REST APIs, implemented client-driven features, optimized database performance, worked with background job processing, and contributed throughout the software development lifecycle.
+I completed an **Executive Diploma in Machine Learning & AI at IIIT Bangalore** and build end-to-end **LLM applications**: function-calling assistants, **Retrieval-Augmented Generation (RAG)** with semantic search and reranking, and evaluation-driven prompt engineering.
 
-I'm currently expanding into **Generative AI**, building applications powered by **Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), LangChain, and AI Agents**.
+I like pairing ML and LLM skills with solid backend engineering, so AI features are reliable, measurable, and shippable.
 
-I enjoy solving backend challenges, designing scalable systems, and writing clean, maintainable code.
+---
+
+## 🚀 Featured AI Projects
+
+### 🛍️ [ShopAssist AI 2.0](https://github.com/M1sbah/ShopAssistAI) — LLM Recommendation Assistant
+Turns natural-language requirements into personalized laptop recommendations using **LLMs, prompt engineering and function calling**.
+- 📈 Intent accuracy **78% → 91%**
+- 🎯 Hallucinations reduced **14% → 4%**
+- ✅ **96%** tool success rate
+- **Stack:** Python · GPT-4.1-mini · Function Calling · ChromaDB
+
+### 📧 [Email Search AI](https://github.com/M1sbah/Email-Search-AI) — Retrieval-Augmented Generation
+RAG system for semantic search and question answering over enterprise email threads: ingestion, thread assembly, embeddings, vector retrieval, caching and **cross-encoder reranking**.
+- **Stack:** Python · ChromaDB · Sentence Transformers · Cross-Encoder · OpenAI
+
+### 📊 [LR Delivery Time Estimation](https://github.com/M1sbah/LR_Delivery_Time_Prediction) — Regression Case Study
+Multiple linear regression to estimate delivery time from Porter order data: EDA, outlier handling, MinMax scaling, and feature selection with Recursive Feature Elimination (8 features).
+- Baseline explains ~47% of variance on test data (R² = 0.4706, MAE = 0.1376)
+- **Stack:** Python · Scikit-learn · Pandas · NumPy · Statsmodels
+
+### More
+- [**EDA_Optimising_NYC-Taxis**](https://github.com/M1sbah/EDA_Optimising_NYC-Taxis): exploratory data analysis of NYC taxi data
+- [**alert_flow**](https://github.com/M1sbah/alert_flow): alerting / notification workflow project
 
 ---
 
 ## ✨ Highlights
 
-- 💼 2.5+ years of professional software development experience
-- 🚀 Developed and maintained production-ready Ruby on Rails applications
-- ⚡ Designed scalable RESTful APIs and backend services
-- 🗄️ Experienced with PostgreSQL, Redis, Sidekiq, and Shoryuken
-- 🐳 Hands-on experience with Docker, GitHub Actions, and CI/CD workflows
-- 🤖 Building AI-powered applications using LangChain, RAG, and LLMs
-- 🌱 Passionate about clean architecture, system design, and continuous learning
-
----
-
-## 🚀 Currently Exploring
-
-- 🤖 Generative AI
-- 🧠 Retrieval-Augmented Generation (RAG)
-- 🔗 LangChain & AI Agents
-- ☁️ AWS & Cloud Services
-- 🐳 Docker & DevOps
-- 🏗️ Scalable System Design
+- 🤖 Built LLM applications with function calling, RAG, embeddings, vector search and reranking
+- 📏 Evaluation-minded: measured intent accuracy, hallucination rate and tool success rate
+- 💼 3+ years of professional software engineering experience
+- 🚀 Production Ruby on Rails applications, REST APIs and asynchronous workflows
+- 🗄️ PostgreSQL, Redis, AWS SQS, Shoryuken, Docker
+- 🎓 Executive Diploma in ML & AI, IIIT Bangalore (CGPA 3.62/4.00)
 
 ---
 
 ## 💼 Professional Experience
 
-### Full Stack Developer (Ruby on Rails)
+### Associate Engineer — OctaScale Technologies Pvt. Ltd. (Aug 2023 – Present)
+*Temp-Mate Cloud, an IoT monitoring platform*
 
-- Developed and maintained scalable web applications
-- Built RESTful APIs for production environments
-- Implemented client-requested features and business workflows
-- Debugged and optimized existing applications
-- Worked with PostgreSQL database design and optimization
-- Implemented asynchronous background jobs using Redis and Shoryuken
-- Participated in release management and deployment workflows
-- Collaborated with cross-functional teams throughout the software development lifecycle
+- Develop and maintain full-stack Ruby on Rails features and REST APIs, turning client requirements into production functionality
+- Build asynchronous, queue-based processing workflows with Shoryuken and AWS SQS; use Redis caching for high-volume AWS datapoints
+- Designed a centralized Audit Log framework with recursive data extraction for traceability and faster production debugging
+- Built internal tools and data capabilities: Data Import Pipeline, Background Job Tracker, Release Management Board, Dynamic Geofencing
+- Contribute to feature design, database schema changes and code reviews; investigate issues with Airbrake, CloudWatch and Rails debugging tools
 
 ---
 
 ## 🛠 Tech Stack
 
+### Generative AI
+LLMs • RAG • Prompt Engineering • Function Calling • Embeddings • Vector Search • Reranking • LLM Evaluation • LangChain
+
+### Machine Learning
+Supervised Learning • Regression • Feature Selection • Model Evaluation • NLP
+
+### AI / Data Tools
+GPT-4.1-mini • ChromaDB • Sentence Transformers • Cross-Encoder • Scikit-learn • Pandas • NumPy • Statsmodels
+
 ### Languages
-
 <p>
-<img src="https://skillicons.dev/icons?i=ruby,javascript,python,html,css" />
+<img src="https://skillicons.dev/icons?i=python,ruby,javascript,html,css" />
 </p>
 
-### Backend
-
+### Backend & Cloud
 <p>
-<img src="https://skillicons.dev/icons?i=rails,nodejs" />
+<img src="https://skillicons.dev/icons?i=rails,fastapi,postgres,mysql,mongodb,redis,aws,docker" />
 </p>
 
-### Frontend
-
+### Tools
 <p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,bootstrap" />
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,postman" />
 </p>
-
-### Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,sqlite,redis" />
-</p>
-
-### AI / Machine Learning
-
-- Large Language Models (LLMs)
-- LangChain
-- Retrieval-Augmented Generation (RAG)
-- Prompt Engineering
-- AI Agents
-- Vector Databases
-
-### DevOps & Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=docker,aws,git,github,linux,vscode,postman" />
-</p>
-
----
-
-## 🎯 Areas of Expertise
-
-- Ruby on Rails
-- REST API Development
-- PostgreSQL
-- Database Design
-- Background Job Processing
-- Redis
-- Authentication & Authorization
-- Performance Optimization
-- Docker
-- CI/CD
-- GitHub Actions
-- AI Applications
-- Prompt Engineering
-
----
-
-## 🚀 What I Love Building
-
-- Backend APIs
-- SaaS Platforms
-- AI-Powered Applications
-- Business Automation Tools
-- Internal Dashboards
-- Full Stack Web Applications
 
 ---
 
 ## 📚 Currently Learning
 
-- AI Agents
-- LangGraph
+- AI Agents & LangGraph
 - Model Context Protocol (MCP)
-- Advanced System Design
-- AWS Services
-- Production-Ready AI Systems
+- Production-ready AI systems (evaluation, observability, deployment)
+- AWS & scalable system design
 
 ---
 
 ## 🎓 Education
 
-**Bachelor of Technology (B.Tech)**  
-Information Technology
-
-**Executive Diploma in Machine Learning & AI**
+**Executive Diploma in Machine Learning & AI** — IIIT Bangalore (Jun 2025 – Aug 2026)  
+**B.Tech, Information Technology** — United Institute of Technology, Prayagraj (2019 – 2023)
 
 ---
 
